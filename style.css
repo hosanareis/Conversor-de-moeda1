@@ -1,0 +1,126 @@
+/*font-family: 'Roboto', sans-serif;
+código da cor do plano de fundo dop código inicial feito por Rodolfo: #8a51ff;
+cor branca: #ffffff;
+cor cinza: #d9d9d9
+cor do quadradto feita por Rodolfo: #BBBBBB e #FFFFFF;;
+#f4f4f4
+
+*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+    outline: none;
+}
+
+body {
+   /*background-color: #000000;*/
+   background-color: #8a51ff;
+}
+
+.logo {
+    width: 300px;
+    display: block;
+    margin: 20px auto;
+     border-radius: 20%;
+}    
+
+main {
+    width: 375px;
+    background: #f4f4f4;
+    border-radius: 20px;
+    margin: 0 auto;
+    /* padding: 44px; ---> aplica para os 4 lados*/
+    /* padding: 44px 24px; ----> 1º valor applica em cima e baixo, 2º valor aplica dos lados*/
+    padding: 44px 24px 23px; /*1º valor cima, 2º valor dos lados e 3º valor baixo */
+    /* padding: 44px; ---> 1º valor cima, 2º valor direito , 3º baixo e 4º valor esquerdo*/
+}
+
+label {
+    color: #777777;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.converterDe{
+    appearance: none;
+}
+
+select, input { /*como quero aplicar a mesma formatação, é só colocar vírgula*/
+    background: #FFFFFF;
+    border: 1px solid #bbbbbb;
+    border-radius: 4px;
+    height: 48px;
+    width: 100%;
+    margin-bottom: 24px;
+    /* appearance: none; ---> SERVE PARA TIRAR A SETA QUE FICA AO LADO DO 
+    REAL BRASILEIRO/DOLAR PARA INDICAR QUE TEM MAIS OPÇÕES A SELECIONAR*/
+    padding-left: 7px;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    color: #555555;
+}
+
+
+
+
+button {
+    background: #63de3e;
+    /*background: #8a51ff;*/
+    border-radius: 5px;
+    width: 100%;
+    border: none;
+    height: 48px;
+    font-weight: bold;
+/* color: #63de3e;*/    
+    
+   
+    font-size: 18px;
+    font-weight: 700px;
+    cursor: pointer;
+}
+
+button:hover{
+    opacity: 0.8;
+}
+
+button:hover{
+    opacity: 0.8;
+}
+
+section {
+    border: 1px solid #772fd3;
+    border-radius: 20px;
+    margin-top: 36px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*.arrow-img{
+    margin: 15px 0;
+    border-radius: 500%;
+}
+    */
+
+.currency-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.currency{
+    color: #777777;
+    font-size: 14px;
+}
+
+.currency-value, .currency-value-to-convert{
+    color: #555555;
+    font-weight: 700;
+    font-size: 20px;
+}
+/*cor cinza claro ---> color: #bbbbbb */
